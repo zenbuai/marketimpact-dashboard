@@ -1,0 +1,150 @@
+{
+  "_meta": {
+    "description": "銘柄別アナリスト分析。定義=『1〜2日で戻らず、3営業日経っても上昇が継続したIR』に着目し、出来高・上昇率・IR内容・外部モメンタム（AIセクター/NVIDIA等）で解釈する。時系列で追記更新。",
+    "disclaimer": {
+      "ja": "収集済みの公式開示・メディア・市況データに基づく解釈であり、投資助言ではありません。因果の最終判断は読者が行ってください。",
+      "en": "Interpretation based on collected disclosures, media, and market data. Not investment advice; readers should judge causality themselves."
+    },
+    "updated": "2026-07-06"
+  },
+  "BOT": {
+    "entries": [
+      {
+        "date": "2026-06-18",
+        "range": "2026-05-15 → 2026-07-02",
+        "title": {
+          "ja": "希薄化は「設計された資本モデル」：$20億Roth株式枠＋連続私募でNAV超の株を発行し投資に充当",
+          "en": "Dilution is by design: a $2B Roth equity facility plus serial placements issue above-NAV shares to fund investments"
+        },
+        "body": {
+          "ja": "BOTの株数増（希薄化）は事故ではなく戦略そのもの。5/15にRoth Principal Investmentsから最大$20億の株式発行枠（コミットメント・エクイティ・ファシリティ）を確保し、6月は私募を連発——6/18 $28.9M（加重平均$36.28）、6/26 $36.5M（$29.65）、6/29 $33.9M——と約$99Mを新株発行で調達。資金はStandard BotsのSeries C（$200Mをリード・評価$1B）やFigure AI等のロボティクス投資に充当した。これは「ロボット版MicroStrategy」モデルで、NAVを上回る株価で新株を発行する限り1株当たりNAVはむしろ増える（accretive＝『良い希薄化』）。ただし発行株数は確実に増える（実装時の推定21.5M→23.7M株）ため、mNAVは『株価÷古いNAV/株』でなく『時価総額÷総NAV』で見るのが正しい（現在株数を反映）。6/8には会社自身がNAV乖離を警告し、プレミアム過熱→自社警告→収縮のリズムも作っている。",
+          "en": "BOT's rising share count is not an accident but the strategy itself. On 5/15 it secured a committed equity facility of up to $2B from Roth Principal Investments, then ran serial private placements through June: $28.9M on 6/18 (weighted avg $36.28), $36.5M on 6/26 ($29.65), $33.9M on 6/29, raising about $99M via new shares. The proceeds funded robotics investments such as leading Standard Bots' $200M Series C (at a $1B valuation) and Figure AI. This is the MicroStrategy-for-robotics model: as long as new shares are issued above NAV, NAV-per-share actually rises (accretive, 'good dilution'). But the share count does grow (an estimated ~21.5M to ~23.7M), which is why mNAV should be read as market-cap / total-NAV (reflecting current shares) rather than price / stale NAV-per-share. On 6/8 the company itself warned of NAV divergence, setting a premium-overheat to self-warning to contraction rhythm."
+        }
+      },
+      {
+        "date": "2026-06-02",
+        "range": "2026-06-02 → 2026-06-25",
+        "title": {
+          "ja": "続伸の本命は「低出来高の確信買い」：公式X→本人→Figure AI視察が3営業日+64%まで継続",
+          "en": "The real sustained moves are quiet, low-volume conviction buys: official-X to principal to Figure AI visit held +64% at day 3"
+        },
+        "body": {
+          "ja": "3営業日後も上昇が続いた材料に共通するのは「低出来高」。6/2の公式Xティーザー（Kang CEOの5年ぶりPodcast予告）はd0+10.8%/d1+26.7%/d3+64.0%/d5+79.8%、Kang本人の同日告知もd0+14.4%/d1+32.3%/d3+64.8%と続伸。6/25のFigure AI本社視察もd3+51.4%。いずれも出来高は平常比0.4〜1.2倍にとどまり、過熱なき『静かな買い上がり』＝情報設計による需給誘導が3営業日以降も効いた。逆に短命なのは出来高急増を伴う技術的イベント（cf. 8105の新株予約権行使は出来高12.8倍でも2日で失速）。外部：AIロボティクス／未上場メガキャップ（SpaceX・Anthropic等）へのプレミアム選好、AI半導体・インフラ（NVIDIA等）を含むセクター物色が背景の追い風。",
+          "en": "Every catalyst that kept rising through day 3 shared one trait: low volume. The 6/2 official-X teaser (Kang's first podcast in five years) printed d0 +10.8% / d1 +26.7% / d3 +64.0% / d5 +79.8%; Kang's own same-day post kept climbing (d0 +14.4% / d1 +32.3% / d3 +64.8%). The 6/25 Figure AI HQ visit also held d3 +51.4%. Volume stayed just 0.4-1.2x normal, quiet conviction buying driven by information design that persisted past day 3. Short-lived moves, by contrast, came with volume spikes (cf. 8105 warrant exercise: 12.8x volume yet faded in two days). External backdrop: premium bid for AI-robotics and private mega-caps (SpaceX, Anthropic), plus broader AI semiconductor/infrastructure momentum (NVIDIA and peers)."
+        }
+      }
+    ]
+  },
+  "RVI": {
+    "entries": [
+      {
+        "date": "2026-04-22",
+        "range": "2026-04-22 → 2026-06-12",
+        "title": {
+          "ja": "本命は「実弾のIR」：OpenAIへ$75M投資（公式開示）が出来高6.9倍で3営業日+46%まで続伸",
+          "en": "The winners are real-money IRs: the $75M OpenAI investment (official) held +46% at day 3 on 6.9x volume"
+        },
+        "body": {
+          "ja": "RVIで3営業日以降も上昇が続いたのは「投資実行」の一次材料。4/22のOpenAIへ$75M投資の公式開示はd0+21.4%/d1+15.3%/d3+46.1%/d5+30.4%、しかも出来高は平常比6.9倍＝実弾の一次投資に資金が殺到する典型（高出来高でも続伸した数少ない例）。一方でN-CEN等の定型SEC提出は地味（d3+18%）。RVIは「どこに実際に投資したか」という中身が続伸を作り、事務的開示は反応が薄い。外部：OpenAI・Anthropicを軸にしたAI一次投資テーマへの資金流入、AIインフラ（NVIDIA等）を含むリスクオンが追い風。",
+          "en": "For RVI, the moves that persisted past day 3 were real-money IRs. The 4/22 official disclosure of a $75M OpenAI investment printed d0 +21.4% / d1 +15.3% / d3 +46.1% / d5 +30.4% on 6.9x volume, capital rushing into a concrete primary investment and one of the rare cases where high volume still sustained. Routine SEC filings (N-CEN) barely moved it (d3 +18%). RVI is driven by what it actually invests in; administrative disclosures get muted reactions. External: capital flow into the OpenAI/Anthropic-anchored AI primary-investment theme and risk-on across AI infrastructure (NVIDIA and peers)."
+        }
+      },
+      {
+        "date": "2026-05-08",
+        "range": "2026-05-08 → 2026-05-11",
+        "title": {
+          "ja": "第2の柱は「規模の節目」と新ファンド：時価総額$10億突破の本人告知＋RVII設立報道で3営業日+46%",
+          "en": "A second pillar is milestones and new funds: the $1B market-cap post plus RVII reports held +46% at day 3"
+        },
+        "body": {
+          "ja": "5/8にVlad Tenevが『RVIの時価総額$10億突破』を本人告知し、d0+11.7%/d1+36.7%/d3+46.4%（出来高2.7倍）と続伸。同時期にRobinhoodがアーリーステージ向け第2の上場VCファンド（RVII）をSECに申請との報道も重なり、『上場VCファンドのフランチャイズ化』という成長ストーリーが需給を呼んだ。規模の節目・新商品は、実弾投資に次ぐ続伸ドライバとして機能している。",
+          "en": "On 5/8 Vlad Tenev personally announced RVI crossing a $1B market cap, printing d0 +11.7% / d1 +36.7% / d3 +46.4% (2.7x volume). Around the same time, reports that Robinhood had filed with the SEC for a second listed VC fund (RVII) for early-stage exposure reinforced a 'franchising the listed-VC-fund' growth story that drew demand. Milestones and new products act as the second sustained-move driver after real-money investments."
+        }
+      }
+    ]
+  },
+  "DXYZ": {
+    "entries": [
+      {
+        "date": "2026-05-06",
+        "range": "2026-04-28 → 2026-05-06",
+        "title": {
+          "ja": "自社IRより「投資先の評価改定」で続伸：Anthropic $1.2T観測で3営業日+86%、SpaceX観測でも続伸",
+          "en": "Driven by portfolio revaluations, not its own IR: Anthropic $1.2T held +86% at day 3; SpaceX chatter also sustained"
+        },
+        "body": {
+          "ja": "DXYZの続伸は自社開示でなく『ポートフォリオ企業の評価ニュース』が主。5/6の『Anthropicのプレ IPO評価$1.2Tへ』拡散（79万imp）はd0+6.4%/d1+17.3%/d3+85.8%、4/29のAnthropic $900B調達検討（Bloomberg）はd3+32.0%/d5+39.8%、4/28のSpaceX IPO『$1.75T規模』観測（137万imp）もd3+16.2%/d5+28.4%と続伸。DXYZは実質「AI未上場メガキャップ（Anthropic/OpenAI/SpaceX）の評価インフレのプロキシ」。外部：NVIDIA主導のAI半導体リスクオンが背景。",
+          "en": "DXYZ's sustained moves come from portfolio revaluations, not its own filings. The 5/6 'Anthropic pre-IPO to $1.2T' viral post (790k imp) held d0 +6.4% / d1 +17.3% / d3 +85.8%; the 4/29 Anthropic $900B raise talk (Bloomberg) held d3 +32.0% / d5 +39.8%; the 4/28 'SpaceX IPO at $1.75T' viral (1.37M imp) held d3 +16.2% / d5 +28.4%. DXYZ effectively trades as a proxy for the valuation inflation of private AI mega-caps (Anthropic, OpenAI, SpaceX). External: NVIDIA-led AI-semiconductor risk-on."
+        }
+      },
+      {
+        "date": "2026-05-11",
+        "range": "2026-05-11 → 2026-05-13",
+        "title": {
+          "ja": "対照的に「自社の希薄化」は短命：ATM募集(424B3)は当日+30%も出来高5.7倍で1週反落、SPV確認報道で急落",
+          "en": "By contrast, its own dilution is short-lived: the 424B3 offering popped +30% on 5.7x volume then reversed within a week; the SPV report triggered a drop"
+        },
+        "body": {
+          "ja": "投資先評価が上げ材料である一方、自社の資金調達はむしろ重し。5/11の424B3（自社ATM募集・出来高5.7倍）はd0+30.5%だがd1-2.2%/d3-16.6%と反落＝希薄化イベントは『高出来高・短命』の典型。さらに5/13、AnthropicやOpenAIをSPV経由で間接保有する構造がメディアで確認されると急落（d5-9.0%）——『直接保有でなくSPVの持分』という構造リスクが意識された。DXYZは『投資先の評価＝上げ／自社の発行・構造リスク＝下げ』と役割が明確。",
+          "en": "While investee revaluations lift it, its own capital raising is a drag. The 5/11 424B3 (own ATM offering, 5.7x volume) popped d0 +30.5% then reversed to d1 -2.2% / d3 -16.6%, the textbook 'high-volume, short-lived' dilution. Then on 5/13, media confirmation that DXYZ holds Anthropic and OpenAI indirectly via SPVs triggered a drop (d5 -9.0%), as structural risk (SPV stakes rather than direct ownership) came into focus. For DXYZ the roles are clear: investee valuations lift, own issuance and structural risk weigh."
+        }
+      }
+    ]
+  },
+  "VCX": {
+    "entries": [
+      {
+        "date": "2026-05-04",
+        "range": "2026-04-29 → 2026-05-08",
+        "title": {
+          "ja": "Anthropic評価の「レバレッジ」：投資先$900B〜$1.2T報道で3営業日+46〜100%、5営業日で最大+192%",
+          "en": "A leveraged play on Anthropic valuation: investee $900B-$1.2T reports held +46-100% at day 3, up to +192% by day 5"
+        },
+        "body": {
+          "ja": "VCXも投資先Anthropic連動が鮮明。5/4のAnthropic『$900B・OpenAI超え』Forbes報道はd0+21.6%/d1+45.7%/d3+52.5%/d5+191.9%、5/6の$1.2T観測はd3+100.3%/d5+78.5%、4/29のBloomberg報道もd3+46.2%/d5+102.1%と続伸。出来高は0.5〜1.6倍と過熱少なめで、テーマ買いが3営業日以降も継続。VCXは事実上『Anthropic評価のプロキシ』で、投資先の一次評価が最大の続伸ドライバ。外部：AI未上場評価インフレとNVIDIA主導のセクターモメンタム。",
+          "en": "VCX is clearly a proxy for Anthropic valuation. The 5/4 Forbes report (Anthropic $900B, above OpenAI) printed d0 +21.6% / d1 +45.7% / d3 +52.5% / d5 +191.9%; the 5/6 $1.2T post held d3 +100.3% / d5 +78.5%; the 4/29 Bloomberg report held d3 +46.2% / d5 +102.1%. Volume stayed a modest 0.5-1.6x, theme buying that persisted past day 3. VCX effectively trades as a leveraged proxy on investee revaluations. External: private-AI valuation inflation and NVIDIA-led sector momentum."
+        }
+      },
+      {
+        "date": "2026-05-08",
+        "range": "2026-04-28 → 2026-05-08",
+        "title": {
+          "ja": "自社の一次開示も効く：ポートフォリオ更新(公式)で翌日+91%、SpaceX観測でも5営業日+62%",
+          "en": "Its own primary disclosures work too: the official portfolio update jumped +91% next day, and SpaceX chatter held +62% at day 5"
+        },
+        "body": {
+          "ja": "投資先の評価改定に加え、VCX自身の一次開示も反応する。5/8の公式ニュースルームによるポートフォリオ更新はd0+32.5%/d1+91.5%/d3+70.7%と急伸——中身のある一次情報は自社発でも続伸を作る。4/28のSpaceX IPO『$1.75T規模』観測（137万imp）もd3+11.2%/d5+62.1%と時間差で効いた。VCXは『投資先評価＋自社の中身ある開示』の二本柱で、いずれも過熱なき出来高で3営業日以降も持続しやすい。",
+          "en": "Beyond investee revaluations, VCX's own primary disclosures also move it. The 5/8 official newsroom portfolio update spiked d0 +32.5% / d1 +91.5% / d3 +70.7%; substantive primary information sustains even when self-issued. The 4/28 'SpaceX IPO at $1.75T' viral (1.37M imp) also worked with a lag (d3 +11.2% / d5 +62.1%). VCX runs on two pillars, investee valuations plus its own substantive disclosures, both tending to persist past day 3 without overheated volume."
+        }
+      }
+    ]
+  },
+  "8105": {
+    "entries": [
+      {
+        "date": "2026-05-27",
+        "range": "2026-05-27 → 2026-06-05",
+        "title": {
+          "ja": "本命は5/27 AIインフラ投資開示：3営業日+173%まで続伸（出来高0.3倍）。新株予約権の大量行使(出来高12.8倍)は2日で失速",
+          "en": "The winner is the 5/27 AI-infrastructure disclosure: +173% at day 3 on 0.3x volume, while the mass warrant exercise (12.8x volume) faded in two days"
+        },
+        "body": {
+          "ja": "8105最大の続伸は5/27『子会社等における新規事業（AIインフラ投資事業）の開始およびファンド出資』の公式日本IR（SpaceX／Figure AIへの実投資）。d0+49.5%/d1+99.0%/d3+173.3%/d5+173.3%と3営業日以降も高原状態を維持し、しかも出来高は平常比0.3倍＝薄商いで売りが出ず買い一巡＝強い確信の典型。決定的な対照が6/1の『新株予約権の大量行使』で、出来高は平常比12.8倍と急増したがd0+32.7%/d1+71.2%からd3+14.4%/d5-1.9%へ失速＝希薄化イベントは高出来高でも短命という核心を体現。8105は『事業の中身（SpaceX・Figure AI等の実投資）＝続伸／資金調達・行使＝反落』と役割が明確。ビットコインは未購入で、外部の追い風はAIインフラ／宇宙（SpaceX）テーマの資金流入。",
+          "en": "8105's biggest sustained move was the 5/27 official Japanese IR (start of a new AI-infrastructure investment business and fund contribution, real investments in SpaceX / Figure AI). It printed d0 +49.5% / d1 +99.0% / d3 +173.3% / d5 +173.3%, holding a plateau past day 3 on just 0.3x volume, thin tape with no selling, a hallmark of strong conviction. The decisive contrast is the 6/1 mass warrant exercise: volume spiked to 12.8x normal, yet it faded from d0 +32.7% / d1 +71.2% to d3 +14.4% / d5 -1.9%, embodying the thesis that dilution is high-volume but short-lived. Roles are clear: business substance (real SpaceX/Figure AI investments) sustains; financing and exercises reverse. It has not bought bitcoin; the external tailwind is capital flow into AI-infrastructure and space (SpaceX) themes."
+        }
+      },
+      {
+        "date": "2026-04-15",
+        "range": "2026-04-03 → 2026-04-15",
+        "title": {
+          "ja": "土台は「上場維持の正常化」：監理銘柄解除で3営業日+38%、CEOの株主レターも地合いを整えた",
+          "en": "The base was a listing normalization: the supervision-flag removal held +38% at day 3, and the CEO's shareholder letter set the tone"
+        },
+        "body": {
+          "ja": "AIインフラ投資に先立ち、4月は『上場企業としての正常化』が土台を作った。4/15の『上場維持基準への適合・監理銘柄（確認中）指定の解除』はd0+39.4%/d1+34.7%/d3+37.8%（出来高1.4倍）と、退場リスク後退が素直に買われた。4/3にはPhillip Lord CEOが株主向けオープンレターを投稿しd3+9.6%——経営陣の発信が期待を醸成。旧・堀田丸正からBitcoin Japanへの転換期に、まず存続と方向性が確認され、その上に5/27のAIインフラ投資という『中身』が乗って大相場になった、という順序が読み取れる。",
+          "en": "Ahead of the AI-infrastructure pivot, April built the base through normalization as a listed company. The 4/15 'compliance with listing-maintenance criteria and removal of the supervision (under-review) designation' held d0 +39.4% / d1 +34.7% / d3 +37.8% (1.4x volume), a straightforward bid as delisting risk receded. On 4/3 CEO Phillip Lord posted a shareholder open letter (d3 +9.6%), management communication building expectations. In the transition from the old Hotta Marusho to Bitcoin Japan, survival and direction were confirmed first, and the 5/27 AI-infrastructure investment then layered substance on top to create the big move."
+        }
+      }
+    ]
+  }
+}

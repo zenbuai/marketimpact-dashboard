@@ -1,0 +1,4385 @@
+{
+  "runs": [
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-28 06:15:02",
+      "finished": "2026-11-28 06:16:50",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-27 15:45:03",
+      "finished": "2026-11-27 15:48:14",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-27 06:15:01",
+      "finished": "2026-11-27 06:20:00",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        },
+        {
+          "name": "weekly_paid_trigger",
+          "result": "FAIL"
+        }
+      ],
+      "failed": [
+        "validate_release",
+        "weekly_paid_trigger"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "weekly_paid",
+      "started": "2026-11-27 06:16:48",
+      "finished": "2026-11-27 06:18:34",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "collect_x_timelines",
+          "result": "SKIP",
+          "note": "X収集は課金停止中のためスキップ、失敗ではない。再開はX_COLLECTION_ENABLED=1"
+        },
+        {
+          "name": "rebuild_after_x",
+          "result": "OK"
+        },
+        {
+          "name": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "name": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_before_investigate",
+          "result": "OK"
+        },
+        {
+          "name": "investigate_alerts",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_final",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "FAIL"
+        },
+        {
+          "name": "validate_release",
+          "result": "SKIP",
+          "note": "rebuild/build failed"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "SKIP",
+          "note": "release validation hard failure"
+        },
+        {
+          "name": "deploy_job_status_cloudflare",
+          "result": "SKIP",
+          "note": "品質ゲート失敗のためstatus配信も見送り"
+        }
+      ],
+      "failed": [
+        "collect_cef_x_posts",
+        "collect_portfolio_equity",
+        "investigate_alerts",
+        "build"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "FAIL"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-26 15:45:05",
+      "finished": "2026-11-26 15:48:13",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-26 06:15:01",
+      "finished": "2026-11-26 06:20:02",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        },
+        {
+          "name": "weekly_paid_trigger",
+          "result": "FAIL"
+        }
+      ],
+      "failed": [
+        "validate_release",
+        "weekly_paid_trigger"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "weekly_paid",
+      "started": "2026-11-26 06:16:48",
+      "finished": "2026-11-26 06:18:35",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "collect_x_timelines",
+          "result": "SKIP",
+          "note": "X収集は課金停止中のためスキップ、失敗ではない。再開はX_COLLECTION_ENABLED=1"
+        },
+        {
+          "name": "rebuild_after_x",
+          "result": "OK"
+        },
+        {
+          "name": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "name": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_before_investigate",
+          "result": "OK"
+        },
+        {
+          "name": "investigate_alerts",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_final",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "FAIL"
+        },
+        {
+          "name": "validate_release",
+          "result": "SKIP",
+          "note": "rebuild/build failed"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "SKIP",
+          "note": "release validation hard failure"
+        },
+        {
+          "name": "deploy_job_status_cloudflare",
+          "result": "SKIP",
+          "note": "品質ゲート失敗のためstatus配信も見送り"
+        }
+      ],
+      "failed": [
+        "collect_cef_x_posts",
+        "collect_portfolio_equity",
+        "investigate_alerts",
+        "build"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "FAIL"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-25 15:45:04",
+      "finished": "2026-11-25 15:48:12",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-25 06:15:05",
+      "finished": "2026-11-25 06:20:06",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        },
+        {
+          "name": "weekly_paid_trigger",
+          "result": "FAIL"
+        }
+      ],
+      "failed": [
+        "validate_release",
+        "weekly_paid_trigger"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "weekly_paid",
+      "started": "2026-11-25 06:16:54",
+      "finished": "2026-11-25 06:18:41",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "collect_x_timelines",
+          "result": "SKIP",
+          "note": "X収集は課金停止中のためスキップ、失敗ではない。再開はX_COLLECTION_ENABLED=1"
+        },
+        {
+          "name": "rebuild_after_x",
+          "result": "OK"
+        },
+        {
+          "name": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "name": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_before_investigate",
+          "result": "OK"
+        },
+        {
+          "name": "investigate_alerts",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_final",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "FAIL"
+        },
+        {
+          "name": "validate_release",
+          "result": "SKIP",
+          "note": "rebuild/build failed"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "SKIP",
+          "note": "release validation hard failure"
+        },
+        {
+          "name": "deploy_job_status_cloudflare",
+          "result": "SKIP",
+          "note": "品質ゲート失敗のためstatus配信も見送り"
+        }
+      ],
+      "failed": [
+        "collect_cef_x_posts",
+        "collect_portfolio_equity",
+        "investigate_alerts",
+        "build"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "FAIL"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-24 15:45:05",
+      "finished": "2026-11-24 15:48:15",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-24 06:15:04",
+      "finished": "2026-11-24 06:20:10",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        },
+        {
+          "name": "weekly_paid_trigger",
+          "result": "FAIL"
+        }
+      ],
+      "failed": [
+        "validate_release",
+        "weekly_paid_trigger"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "weekly_paid",
+      "started": "2026-11-24 06:16:58",
+      "finished": "2026-11-24 06:18:44",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "collect_x_timelines",
+          "result": "SKIP",
+          "note": "X収集は課金停止中のためスキップ、失敗ではない。再開はX_COLLECTION_ENABLED=1"
+        },
+        {
+          "name": "rebuild_after_x",
+          "result": "OK"
+        },
+        {
+          "name": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "name": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_before_investigate",
+          "result": "OK"
+        },
+        {
+          "name": "investigate_alerts",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_final",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "FAIL"
+        },
+        {
+          "name": "validate_release",
+          "result": "SKIP",
+          "note": "rebuild/build failed"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "SKIP",
+          "note": "release validation hard failure"
+        },
+        {
+          "name": "deploy_job_status_cloudflare",
+          "result": "SKIP",
+          "note": "品質ゲート失敗のためstatus配信も見送り"
+        }
+      ],
+      "failed": [
+        "collect_cef_x_posts",
+        "collect_portfolio_equity",
+        "investigate_alerts",
+        "build"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "FAIL"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-23 15:45:04",
+      "finished": "2026-11-23 15:50:03",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        },
+        {
+          "name": "weekly_paid_trigger",
+          "result": "FAIL"
+        }
+      ],
+      "failed": [
+        "validate_release",
+        "weekly_paid_trigger"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "weekly_paid",
+      "started": "2026-11-23 15:46:48",
+      "finished": "2026-11-23 15:48:37",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "collect_x_timelines",
+          "result": "SKIP",
+          "note": "X収集は課金停止中のためスキップ、失敗ではない。再開はX_COLLECTION_ENABLED=1"
+        },
+        {
+          "name": "rebuild_after_x",
+          "result": "OK"
+        },
+        {
+          "name": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "name": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_before_investigate",
+          "result": "OK"
+        },
+        {
+          "name": "investigate_alerts",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_final",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "FAIL"
+        },
+        {
+          "name": "validate_release",
+          "result": "SKIP",
+          "note": "rebuild/build failed"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "SKIP",
+          "note": "release validation hard failure"
+        },
+        {
+          "name": "deploy_job_status_cloudflare",
+          "result": "SKIP",
+          "note": "品質ゲート失敗のためstatus配信も見送り"
+        }
+      ],
+      "failed": [
+        "collect_cef_x_posts",
+        "collect_portfolio_equity",
+        "investigate_alerts",
+        "build"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "FAIL"
+        }
+      ]
+    },
+    {
+      "job": "weekly_paid",
+      "started": "2026-11-21 07:30:05",
+      "finished": "2026-11-21 07:32:27",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "collect_x_timelines",
+          "result": "SKIP",
+          "note": "X収集は課金停止中のためスキップ、失敗ではない。再開はX_COLLECTION_ENABLED=1"
+        },
+        {
+          "name": "rebuild_after_x",
+          "result": "OK"
+        },
+        {
+          "name": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "name": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_before_investigate",
+          "result": "OK"
+        },
+        {
+          "name": "investigate_alerts",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_final",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "FAIL"
+        },
+        {
+          "name": "validate_release",
+          "result": "SKIP",
+          "note": "rebuild/build failed"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "SKIP",
+          "note": "release validation hard failure"
+        },
+        {
+          "name": "deploy_job_status_cloudflare",
+          "result": "SKIP",
+          "note": "品質ゲート失敗のためstatus配信も見送り"
+        }
+      ],
+      "failed": [
+        "collect_cef_x_posts",
+        "collect_portfolio_equity",
+        "investigate_alerts",
+        "build"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "FAIL"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-21 06:15:00",
+      "finished": "2026-11-21 06:18:17",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-20 15:45:05",
+      "finished": "2026-11-20 15:48:13",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-20 06:15:03",
+      "finished": "2026-11-20 06:48:34",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        },
+        {
+          "name": "weekly_paid_trigger",
+          "result": "FAIL"
+        }
+      ],
+      "failed": [
+        "validate_release",
+        "weekly_paid_trigger"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "weekly_paid",
+      "started": "2026-11-20 06:42:37",
+      "finished": "2026-11-20 06:47:01",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "collect_x_timelines",
+          "result": "SKIP",
+          "note": "X収集は課金停止中のためスキップ、失敗ではない。再開はX_COLLECTION_ENABLED=1"
+        },
+        {
+          "name": "rebuild_after_x",
+          "result": "OK"
+        },
+        {
+          "name": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "name": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_before_investigate",
+          "result": "OK"
+        },
+        {
+          "name": "investigate_alerts",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_final",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "collect_cef_x_posts",
+        "collect_portfolio_equity",
+        "investigate_alerts",
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "FAIL"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-19 15:45:00",
+      "finished": "2026-11-19 15:50:59",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-19 06:15:05",
+      "finished": "2026-11-19 06:18:21",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-18 15:45:05",
+      "finished": "2026-11-18 15:48:23",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-18 06:15:03",
+      "finished": "2026-11-18 06:18:00",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        },
+        {
+          "name": "deploy_job_status_cloudflare",
+          "result": "FAIL"
+        }
+      ],
+      "failed": [
+        "validate_release",
+        "deploy_job_status_cloudflare"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-17 15:45:05",
+      "finished": "2026-11-17 15:48:25",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-17 06:15:05",
+      "finished": "2026-11-17 06:18:17",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-16 15:45:03",
+      "finished": "2026-11-16 15:48:10",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "weekly_paid",
+      "started": "2026-11-14 07:30:05",
+      "finished": "2026-11-14 07:40:17",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "collect_x_timelines",
+          "result": "SKIP",
+          "note": "X収集は課金停止中のためスキップ、失敗ではない。再開はX_COLLECTION_ENABLED=1"
+        },
+        {
+          "name": "rebuild_after_x",
+          "result": "OK"
+        },
+        {
+          "name": "collect_cef_x_posts",
+          "result": "OK"
+        },
+        {
+          "name": "collect_portfolio_equity",
+          "result": "OK"
+        },
+        {
+          "name": "rebuild_before_investigate",
+          "result": "OK"
+        },
+        {
+          "name": "investigate_alerts",
+          "result": "OK"
+        },
+        {
+          "name": "rebuild_final",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        },
+        {
+          "name": "impact_trigger_complete",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "OK"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "OK"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "OK"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-14 06:15:05",
+      "finished": "2026-11-14 06:18:23",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-13 15:45:05",
+      "finished": "2026-11-13 15:48:18",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-13 06:15:04",
+      "finished": "2026-11-13 06:18:18",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-12 15:45:04",
+      "finished": "2026-11-12 15:48:14",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-12 06:15:03",
+      "finished": "2026-11-12 06:18:16",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-11 15:45:05",
+      "finished": "2026-11-11 15:48:15",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-11 06:15:01",
+      "finished": "2026-11-11 06:18:15",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-10 15:45:01",
+      "finished": "2026-11-10 15:48:11",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-10 06:15:02",
+      "finished": "2026-11-10 06:18:16",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-09 15:45:04",
+      "finished": "2026-11-09 15:48:33",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "weekly_paid",
+      "started": "2026-11-07 07:30:00",
+      "finished": "2026-11-07 07:31:43",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "collect_x_timelines",
+          "result": "SKIP",
+          "note": "X収集は課金停止中のためスキップ、失敗ではない。再開はX_COLLECTION_ENABLED=1"
+        },
+        {
+          "name": "rebuild_after_x",
+          "result": "OK"
+        },
+        {
+          "name": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "name": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_before_investigate",
+          "result": "OK"
+        },
+        {
+          "name": "investigate_alerts",
+          "result": "FAIL"
+        },
+        {
+          "name": "rebuild_final",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "FAIL"
+        },
+        {
+          "name": "validate_release",
+          "result": "SKIP",
+          "note": "rebuild/build failed"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "SKIP",
+          "note": "release validation hard failure"
+        },
+        {
+          "name": "deploy_job_status_cloudflare",
+          "result": "SKIP",
+          "note": "品質ゲート失敗のためstatus配信も見送り"
+        }
+      ],
+      "failed": [
+        "collect_cef_x_posts",
+        "collect_portfolio_equity",
+        "investigate_alerts",
+        "build"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "FAIL"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-07 06:15:05",
+      "finished": "2026-11-07 06:18:21",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-06 15:45:04",
+      "finished": "2026-11-06 15:48:11",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-06 06:15:05",
+      "finished": "2026-11-06 06:18:18",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-05 15:45:06",
+      "finished": "2026-11-05 15:48:31",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-05 06:15:05",
+      "finished": "2026-11-05 06:18:21",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-04 15:45:05",
+      "finished": "2026-11-04 15:48:15",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-04 06:15:04",
+      "finished": "2026-11-04 06:18:16",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_jp",
+      "started": "2026-11-03 15:45:05",
+      "finished": "2026-11-03 15:48:13",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "SEC fund filings",
+          "result": "SKIP",
+          "note": "market=jp"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "job": "daily_free_us",
+      "started": "2026-11-03 06:15:05",
+      "finished": "2026-11-03 06:18:20",
+      "status": "PARTIAL",
+      "steps": [
+        {
+          "name": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "name": "digital-asset treasuries",
+          "result": "SKIP",
+          "note": "market=us"
+        },
+        {
+          "name": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "name": "collect_official_feeds",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "collect_youtube",
+          "result": "SKIP",
+          "note": "disabled by user 2026-10-23"
+        },
+        {
+          "name": "factcheck_youtube",
+          "result": "SKIP",
+          "note": "collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "zero_streak_check",
+          "result": "SKIP",
+          "note": "official feeds and youtube collection disabled by user 2026-10-23"
+        },
+        {
+          "name": "rebuild",
+          "result": "OK"
+        },
+        {
+          "name": "build",
+          "result": "OK"
+        },
+        {
+          "name": "validate_release",
+          "result": "STALE"
+        },
+        {
+          "name": "deploy_cloudflare",
+          "result": "OK"
+        }
+      ],
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-11-28 06:16:50",
+  "latest_by_job": {
+    "daily_free": {
+      "started": "2026-08-26 15:45:04",
+      "finished": "2026-08-26 15:52:41",
+      "status": "PARTIAL",
+      "failed": [
+        "collect_youtube",
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "OK"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "FAIL"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "OK"
+        }
+      ]
+    },
+    "weekly_paid": {
+      "started": "2026-11-27 06:16:48",
+      "finished": "2026-11-27 06:18:34",
+      "status": "PARTIAL",
+      "failed": [
+        "collect_cef_x_posts",
+        "collect_portfolio_equity",
+        "investigate_alerts",
+        "build"
+      ],
+      "sources": [
+        {
+          "source": "x_timelines",
+          "step": "collect_x_timelines",
+          "result": "SKIP"
+        },
+        {
+          "source": "grok_x_search",
+          "step": "collect_cef_x_posts",
+          "result": "FAIL"
+        },
+        {
+          "source": "portfolio_equity_news",
+          "step": "collect_portfolio_equity",
+          "result": "FAIL"
+        },
+        {
+          "source": "grok_alert_investigation",
+          "step": "investigate_alerts",
+          "result": "FAIL"
+        }
+      ]
+    },
+    "daily_free_us": {
+      "started": "2026-11-28 06:15:02",
+      "finished": "2026-11-28 06:16:50",
+      "status": "PARTIAL",
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    },
+    "daily_free_jp": {
+      "started": "2026-11-27 15:45:03",
+      "finished": "2026-11-27 15:48:14",
+      "status": "PARTIAL",
+      "failed": [
+        "validate_release"
+      ],
+      "sources": [
+        {
+          "source": "ir_official_projection",
+          "step": "project_ir_officials",
+          "result": "OK"
+        },
+        {
+          "source": "fund_portfolio",
+          "step": "collect_fund_portfolio_pct",
+          "result": "OK"
+        },
+        {
+          "source": "official_feeds",
+          "step": "collect_official_feeds",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube",
+          "step": "collect_youtube",
+          "result": "SKIP"
+        },
+        {
+          "source": "youtube_factcheck",
+          "step": "factcheck_youtube",
+          "result": "SKIP"
+        }
+      ]
+    }
+  },
+  "latest_by_source": {
+    "jp_ir_tdnet": {
+      "job": "daily_free",
+      "checked_at": "2026-08-22 06:27:57",
+      "result": "OK",
+      "step": "collect_jp_ir_tdnet"
+    },
+    "us_sec_edgar": {
+      "job": "daily_free",
+      "checked_at": "2026-08-22 06:27:57",
+      "result": "OK",
+      "step": "collect_us_sec_edgar"
+    },
+    "fund_portfolio": {
+      "job": "daily_free_us",
+      "checked_at": "2026-11-28 06:16:50",
+      "result": "OK",
+      "step": "collect_fund_portfolio_pct"
+    },
+    "official_feeds": {
+      "job": "daily_free_us",
+      "checked_at": "2026-11-28 06:16:50",
+      "result": "SKIP",
+      "step": "collect_official_feeds"
+    },
+    "youtube": {
+      "job": "daily_free_us",
+      "checked_at": "2026-11-28 06:16:50",
+      "result": "SKIP",
+      "step": "collect_youtube"
+    },
+    "youtube_factcheck": {
+      "job": "daily_free_us",
+      "checked_at": "2026-11-28 06:16:50",
+      "result": "SKIP",
+      "step": "factcheck_youtube"
+    },
+    "x_timelines": {
+      "job": "weekly_paid",
+      "checked_at": "2026-11-27 06:18:34",
+      "result": "SKIP",
+      "step": "collect_x_timelines"
+    },
+    "grok_x_search": {
+      "job": "weekly_paid",
+      "checked_at": "2026-11-27 06:18:34",
+      "result": "FAIL",
+      "step": "collect_cef_x_posts"
+    },
+    "portfolio_equity_news": {
+      "job": "weekly_paid",
+      "checked_at": "2026-11-27 06:18:34",
+      "result": "FAIL",
+      "step": "collect_portfolio_equity"
+    },
+    "grok_alert_investigation": {
+      "job": "weekly_paid",
+      "checked_at": "2026-11-27 06:18:34",
+      "result": "FAIL",
+      "step": "investigate_alerts"
+    },
+    "ir_official_projection": {
+      "job": "daily_free_us",
+      "checked_at": "2026-11-28 06:16:50",
+      "result": "OK",
+      "step": "project_ir_officials"
+    }
+  }
+}

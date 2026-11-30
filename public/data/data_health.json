@@ -1,0 +1,168 @@
+{
+  "status": "STALE",
+  "checkedAt": "2026-11-30T04:16:22.273207Z",
+  "sources": [
+    {
+      "source": "analyst_notes",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T03:46:36.899735Z",
+      "observedAt": "2026-07-05T15:00:00Z",
+      "latestDataAt": "2026-07-05T15:00:00Z",
+      "rowCount": 5,
+      "reason": "validation passed"
+    },
+    {
+      "source": "dashboard_data",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:22.190068Z",
+      "observedAt": "2026-11-30T04:16:22.145789Z",
+      "latestDataAt": "2026-11-30T04:16:22.145789Z",
+      "rowCount": 627,
+      "reason": "validation passed"
+    },
+    {
+      "source": "job_status",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T03:46:36.905670Z",
+      "observedAt": "2026-11-27T22:31:49Z",
+      "latestDataAt": "2026-11-27T22:31:49Z",
+      "rowCount": 48,
+      "reason": "validation passed"
+    },
+    {
+      "source": "jp_ir_tdnet",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:11.067911Z",
+      "observedAt": "2026-11-27T21:18:16Z",
+      "latestDataAt": "2026-11-16T00:00:00Z",
+      "rowCount": 127,
+      "reason": "validation passed"
+    },
+    {
+      "source": "official_source_coverage",
+      "status": "STALE",
+      "fileModifiedAt": "2026-11-30T03:46:36.963826Z",
+      "observedAt": "2026-10-22T21:19:51.751589Z",
+      "latestDataAt": "2026-09-11T00:00:00Z",
+      "rowCount": 7,
+      "reason": "official coverage partial=top-level; official coverage failed=1; official coverage ok=1; official coverage partial=2; official coverage stale=8; source observation is older than 72 hours"
+    },
+    {
+      "source": "portfolio_pct",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T03:46:57.360281Z",
+      "observedAt": "2026-11-30T03:46:50.999837Z",
+      "latestDataAt": "2026-11-30T03:46:50.999837Z",
+      "rowCount": 5,
+      "reason": "validation passed"
+    },
+    {
+      "source": "price_3350",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:18.558031Z",
+      "observedAt": "2026-11-30T04:16:13.696636Z",
+      "latestDataAt": "2026-11-30T00:00:00Z",
+      "rowCount": 183,
+      "reason": "validation passed"
+    },
+    {
+      "source": "price_8105",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:17.765598Z",
+      "observedAt": "2026-11-30T04:16:13.696636Z",
+      "latestDataAt": "2026-11-30T00:00:00Z",
+      "rowCount": 162,
+      "reason": "validation passed"
+    },
+    {
+      "source": "price_BOT",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:15.198242Z",
+      "observedAt": "2026-11-30T04:16:13.696636Z",
+      "latestDataAt": "2026-11-27T00:00:00Z",
+      "rowCount": 140,
+      "reason": "validation passed"
+    },
+    {
+      "source": "price_DXYZ",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:16.430698Z",
+      "observedAt": "2026-11-30T04:16:13.696636Z",
+      "latestDataAt": "2026-11-27T00:00:00Z",
+      "rowCount": 167,
+      "reason": "validation passed"
+    },
+    {
+      "source": "price_RVI",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:15.809720Z",
+      "observedAt": "2026-11-30T04:16:13.696636Z",
+      "latestDataAt": "2026-11-27T00:00:00Z",
+      "rowCount": 167,
+      "reason": "validation passed"
+    },
+    {
+      "source": "price_VCX",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:17.165952Z",
+      "observedAt": "2026-11-30T04:16:13.696636Z",
+      "latestDataAt": "2026-11-27T00:00:00Z",
+      "rowCount": 167,
+      "reason": "validation passed"
+    },
+    {
+      "source": "rebuild_prices",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:21.727669Z",
+      "observedAt": "2026-11-30T04:16:21.727499Z",
+      "latestDataAt": "2026-11-30T00:00:00Z",
+      "rowCount": 6,
+      "reason": "prices status=ok; price ticker ok=6"
+    },
+    {
+      "source": "rebuild_sheets",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:21.727669Z",
+      "observedAt": "2026-11-30T04:16:21.727499Z",
+      "latestDataAt": null,
+      "rowCount": 1,
+      "reason": "sheets status=disabled"
+    },
+    {
+      "source": "us_sec_edgar",
+      "status": "OK",
+      "fileModifiedAt": "2026-11-30T04:16:11.080177Z",
+      "observedAt": "2026-11-27T21:18:16Z",
+      "latestDataAt": "2026-11-27T00:00:00Z",
+      "rowCount": 245,
+      "reason": "validation passed"
+    },
+    {
+      "source": "x_events",
+      "status": "STALE",
+      "fileModifiedAt": "2026-11-30T03:46:36.934777Z",
+      "observedAt": "2026-11-13T22:40:17Z",
+      "latestDataAt": "2026-11-14T00:00:00Z",
+      "rowCount": 658,
+      "reason": "source observation is older than 240 hours; latest source attempt failed after the latest successful observation"
+    },
+    {
+      "source": "x_posts_raw",
+      "status": "STALE",
+      "fileModifiedAt": "2026-11-30T03:46:36.935512Z",
+      "observedAt": "2026-11-13T22:40:17Z",
+      "latestDataAt": "2026-11-14T00:00:00Z",
+      "rowCount": 658,
+      "reason": "source observation is older than 240 hours; latest source attempt failed after the latest successful observation"
+    },
+    {
+      "source": "youtube_podcast_events",
+      "status": "STALE",
+      "fileModifiedAt": "2026-11-30T03:46:36.943668Z",
+      "observedAt": "2026-10-23T06:47:48.415050Z",
+      "latestDataAt": "2026-10-22T00:00:00Z",
+      "rowCount": 854,
+      "reason": "source observation is older than 72 hours"
+    }
+  ]
+}
